@@ -1,3 +1,2 @@
-*.html linguist-vendored
-*.Rmd linguist-language=R
-*.qmd linguist-language=R
+*.html linguist-generated
+*.qmd linguist-language=R linguist-detectable
