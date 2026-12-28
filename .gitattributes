@@ -1,4 +1,2 @@
 *.html linguist-generated
 *.qmd linguist-language=R linguist-detectable
-dateshift_R.html linguist-generated=true
-dateshift_R.qmd linguist-language=R linguist-detectable=true
